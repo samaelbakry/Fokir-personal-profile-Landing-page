@@ -1,0 +1,91 @@
+/* --------------------------
+   MEDIA QUERIES
+   -------------------------- */
+@media (max-width: 768px) {
+  .container {
+    width: 90%;
+  }
+  .nav-list {
+    display: none;
+  }
+  .responsive-nav {
+    position: fixed;
+    top: 0;
+    right: 0;
+    transform: translateX(-60%);
+    margin: 20px;
+    display: inline;
+  }
+  .nav-list ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+  /* HOME */
+  .home-header h1 {
+    font-size: 36px;
+  }
+  .home-header h3,
+  .home-header h4 {
+    font-size: 18px;
+  }
+  /* INTRO */
+  .intro-flex {
+    flex-direction: column;
+    gap: 20px;
+  }
+  /* SERVICES */
+  .cardbox {
+    flex-direction: column;
+    align-items: center;
+  }
+  .card {
+    width: 90%;
+  }
+  /* PORTFOLIO */
+  .cardbox2 {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .cardB {
+    width: 90%;
+  }
+  /* STATS */
+  .items-wraper {
+    flex-direction: column;
+    align-items: center;
+  }
+  .items {
+    width: 80%;
+  }
+  /* BLOG */
+  .blog-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+  .blog-inner {
+    width: 90%;
+  }
+  /* CONTACT */
+  iframe {
+    width: 100%;
+    height: 200px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .container {
+    width: 90%;
+  }
+  .card {
+    width: 45%;
+  }
+  .cardB {
+    width: 45%;
+  }
+  .blog-inner {
+    width: 45%;
+  }
+  .items {
+    width: 40%;
+  }
+}
